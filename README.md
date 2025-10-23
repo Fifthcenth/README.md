@@ -36,7 +36,7 @@ Meu objetivo é atuar em **empresas em crescimento**, colaborando no desenvolvim
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=fiftcenth&show_icons=true&theme=radical" height="160px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fiftcenth&layout=compact&theme=radical" height="160px" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fiftcenth&layout=compact&theme=radical" height="160px" />
 </p>
 
 ---
